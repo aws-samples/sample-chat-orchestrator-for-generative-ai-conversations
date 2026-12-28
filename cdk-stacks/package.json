@@ -56,7 +56,7 @@
     "@aws-sdk/client-ssm": "^3.1027.0",
     "@cdklabs/generative-ai-cdk-constructs": "^0.1.292",
     "aws-cdk": "^2.178.2",
-    "aws-cdk-lib": "^2.263.0",
+    "aws-cdk-lib": "^2.279.0",
     "source-map-support": "^0.5.21"
   }
 }
